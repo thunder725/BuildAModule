@@ -16,9 +16,9 @@ public class BamOFlag : BamOutput {
         Bahamas, Jamaica, Panama, // GMT -5
         AntiguaAndBarbuda, Barbados, Dominica, Grenada, // GMT -4
         Argentina, Suriname, // GMT -3
-        CoteDIvoire, Iceland, Mauritania, UnitedKingdom, // GMT +0
+        BurkinaFaso, Iceland, Mauritania, SaoTomeAndPrincipe, // GMT +0
         Albania, Angola, CentralAfricanRepublic, EquatorialGuinea, NorthMacedonia, // GMT +1
-        Burundi, Cyprus, Estonia, Eswatini, SouthAfrica, // GMT +2
+        Burundi, Cyprus, Estonia, Eswatini, Tanzania, // GMT +2
         Belarus, Comoros, Uganda, // GMT +3
         Seychelles, // GMT +4
         Kazakhstan, Turkmenistan, // GMT +5
@@ -29,16 +29,16 @@ public class BamOFlag : BamOutput {
     };
     Dictionary<int, Country[]> countriesPerDigit = new Dictionary<int, Country[]>()
     {
-        { 9, new Country[]{ Country.Japan, Country.NorthKorea, Country.Palau, Country.SouthKorea} },
+        { 9, new Country[]{ Country.Japan, Country.NorthKorea, Country.Palau, Country.SouthKorea } },
         { 8, new Country[]{ Country.Brunei, Country.China, Country.Philippines, Country.Taiwan } },
-        { 7, new Country[]{ Country.Cambodia, Country.Laos, Country.Vietnam} },
+        { 7, new Country[]{ Country.Cambodia, Country.Laos, Country.Vietnam } },
         { 6, new Country[]{ Country.Belize,  Country.ElSalvador, Country.Bhutan, Country.Kyrgyzstan } },
         { 5, new Country[]{ Country.Bahamas, Country.Jamaica, Country.Panama, Country.Kazakhstan, Country.Turkmenistan } },
-        { 4, new Country[]{ Country.AntiguaAndBarbuda, Country.Barbados, Country.Dominica, Country.Grenada, Country.Seychelles} },
-        { 3, new Country[]{ Country.Argentina, Country.Suriname, Country.Belarus, Country.Comoros, Country.Uganda} },
-        { 2, new Country[]{ Country.Burundi, Country.Cyprus, Country.Estonia, Country.Eswatini, Country.SouthAfrica } },
-        { 1, new Country[]{ Country.Albania, Country.Angola, Country.CentralAfricanRepublic, Country.EquatorialGuinea, Country.NorthMacedonia} },
-        { 0, new Country[]{ Country.CoteDIvoire, Country.Iceland, Country.Mauritania, Country.UnitedKingdom } }
+        { 4, new Country[]{ Country.AntiguaAndBarbuda, Country.Barbados, Country.Dominica, Country.Grenada, Country.Seychelles } },
+        { 3, new Country[]{ Country.Argentina, Country.Suriname, Country.Belarus, Country.Comoros, Country.Uganda } },
+        { 2, new Country[]{ Country.Burundi, Country.Cyprus, Country.Estonia, Country.Eswatini, Country.Tanzania } },
+        { 1, new Country[]{ Country.Albania, Country.Angola, Country.CentralAfricanRepublic, Country.EquatorialGuinea, Country.NorthMacedonia } },
+        { 0, new Country[]{ Country.BurkinaFaso, Country.Iceland, Country.Mauritania, Country.SaoTomeAndPrincipe } }
     };
 
     [SerializeField] Texture2D[] AllFlags;

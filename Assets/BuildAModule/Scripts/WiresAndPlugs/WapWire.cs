@@ -21,6 +21,7 @@ public class WapWire : MonoBehaviour {
 	{
         dockedWireSelectable.gameObject.SetActive(false);
         plugObject.SetActive(false);
+        selectedLight.gameObject.SetActive(false);
 
     }
 
@@ -28,6 +29,7 @@ public class WapWire : MonoBehaviour {
 	{
         dockedWireSelectable.gameObject.SetActive(true);
         plugObject.SetActive(true);
+        selectedLight.gameObject.SetActive(true);
         wiresRenderers = new MeshRenderer[6];
 
         for (int i = 0; i < 6; i++)

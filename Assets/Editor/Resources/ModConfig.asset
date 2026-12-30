@@ -22,8 +22,13 @@ MonoBehaviour:
     Rule Seed support.\nMore mechanisms, Twitch Plays Support, Souvenir Support and
     custom Mission settings support to be added later.\n\nSecret Santa prompt (by
     Obvious): \"Make a module where the defuser has a choice on what needs to be solved.\"\n\n=-=
-    Version History =-=\r\n=-= 1.0\r\n- Initial Release"
-  version: 1.0.0
+    Version History =-=\r\n=-= 1.0\r\n- Initial Release\n\n=-= 1.0.1\n- Wires & Plugs
+    selection lights not disappearing with the mechanism\n\n=-= 1.0.2\n- Set of Flags:\n>
+    Deleted the United Kingdom (multiple timezones) and replaced it with S\xE3o Tom\xE9
+    and Pr\xEDncipe\n> Deleted C\xF4te d'Ivoire (non colourblind-friendly flag) and
+    replaced it with Burkina Faso\n> Deleted South Africa (multiple timezones) and
+    replaced it with Tanzania"
+  version: 1.0.2
   outputFolder: build
   debugBuild: 1
   previewImage: {fileID: 2800000, guid: cd12b7e513d08e8449d5893c0454b7c1, type: 3}
